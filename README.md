@@ -6,7 +6,7 @@ Built for Week 1 of the Agentic AI Bootcamp, this Streamlit project uses transpa
 
 ## Try the family demo
 
-Start on **Sunday Reset**. The planning date is Sunday, December 13, 2026, even if you open the app months later. The sample family has first-grade twins, AB and PB.
+Start on **Sunday Reset**. The planning date is Sunday, December 13, 2026, even if you open the app months later. The sample family has elementary grade kids, AB and PB.
 
 1. Open **Duplicate reminders consolidated** to compare the library notices. Check off the shared task in **Tomorrow’s Backpack** and see it move to Completed in **Action Center**.
 2. Select **AB** and **PB** in **My Kids** to compare their homework. Each view includes shared responsibilities.

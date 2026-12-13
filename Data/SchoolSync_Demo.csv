@@ -1,0 +1,36 @@
+﻿Communication_ID,Date_Received,Time_Received,Source,Sender,Subject,Message,Child_Name,Attachment_Type
+DEMO-001,2026-12-07,07:12,School newsletter,Larkfern Grove Elementary,The Grove Gazette,Just sharing a little good news. Our first graders filled the kindness tree with 86 paper leaves last week. The photo on page two is my favorite.,Both,PDF
+DEMO-002,2026-12-07,09:08,Email,Ms. Nessa Bellwyn,Reading folder,"Please return AB's reading folder by Friday, Dec 11. I'd love to see the three words she picked out at home.",AB,None
+DEMO-003,2026-12-07,13:25,ParentSquare,Larkfern Grade One,Field trip forms,"Please sign one permission slip per child by Tuesday, Dec 15. The two green forms are tucked inside the blue folders.",Both,Paper form
+DEMO-004,2026-12-07,16:06,Extracurricular learning portals,Acorn Abacus Club,December math tuition,"December tuition is $32 per child, due Friday, Dec 11. You can use one transfer for siblings.",Both,PDF
+DEMO-005,2026-12-07,18:14,WhatsApp,Mr. Oren Mossby,A proud moment,Just sharing a photo of PB reading to her buddy today. She even did different voices for the owls!,PB,Image
+DEMO-006,2026-12-08,08:11,Email,Larkfern Media Loft,Library books,"Please return both library books by Monday, Dec 14. AB has The Blueberry Moon and PB has A Kite for Pip.",Both,PDF
+DEMO-007,2026-12-08,10:42,ParentSquare,Larkfern Science Circle,Science fair registration,"Submit the science fair registration by Tuesday, Dec 15 at 4 pm. One online form covers both sisters.",Both,PDF
+DEMO-008,2026-12-08,12:28,Printed flyer,Larkfern Arts Council,School art competition,"Submit one drawing per child for the school art competition by Wednesday, Dec 16 at 3 pm. Write each artist's name on the back.",Both,Paper flyer
+DEMO-009,2026-12-08,15:50,WhatsApp,Ms. Nessa Bellwyn,Collage afternoon,Bring an old magazine for our collage table today. Torn pages are fine!,AB,None
+DEMO-010,2026-12-08,19:03,Extracurricular learning portals,Peachpine Art Room,Drawing kit,"Pack crayons and a drawing pad for each child for Tuesday, Dec 15. We have plenty of glue sticks here.",Both,None
+DEMO-011,2026-12-09,07:32,SMS,Larkfern Lunchroom,Lunch account,"PB's lunch balance is low. Please pay $9.50 for PB by Friday, Dec 18 to cover the last lunches before break.",PB,None
+DEMO-012,2026-12-09,09:19,Email,Larkfern Science Circle,Science fair registration fee,"The registration fee is $14 per family, due Wednesday, Dec 16. Siblings share a display table.",Both,PDF
+DEMO-013,2026-12-09,14:54,Printed flyer,Kit's family,Kit's birthday party,"PB, join us at Pebbleplum Play Barn on Saturday, Dec 19 from 10 am to 12 pm for Kit's seventh birthday. RSVP by Tuesday, Dec 15 and mention any allergies.",PB,Paper invitation
+DEMO-014,2026-12-09,16:01,SMS,Hushwillow Strings,Violin room,Today's violin lesson is in the upstairs studio at 5 pm. The downstairs floor is being waxed.,Both,None
+DEMO-015,2026-12-09,18:37,Extracurricular learning portals,Hushwillow Strings,Bow practice,"Practice violin for 15 minutes before Wednesday, Dec 16. AB can play the first four bars slowly with the recording.",AB,Audio
+DEMO-016,2026-12-10,08:14,ParentSquare,Larkfern Office,Early dismissal,"Early dismissal is Friday, Dec 18 at 12:20 pm. Please pick up both girls at the west gate at 12:20 pm. There is no afternoon bus.",Both,None
+DEMO-017,2026-12-10,10:26,Email,Larkfern Stage Team,Holiday performance,"Our school holiday performance is Thursday, Dec 17 from 6 pm to 6:45 pm at the Firefly Hall. Please prepare white shirts and dark trousers for both girls by Thursday, Dec 17.",Both,PDF
+DEMO-018,2026-12-10,12:05,WhatsApp,"Lumi, room parent",Teacher appreciation,"Optional teacher appreciation contribution of $5 per family by Wednesday, Dec 16. A handwritten thank-you is just as welcome.",Both,None
+DEMO-019,2026-12-10,15:12,SMS,Cloudbell Music School,Thursday update,"Music class is cancelled on Thursday, Dec 17 so the children can attend the school performance. See you after break!",Both,None
+DEMO-020,2026-12-10,19:42,WhatsApp,Hushwillow Strings,PB's rhythm,"Practice violin for 15 minutes before Wednesday, Dec 16. PB can clap the rhythm once before picking up her bow.",PB,Audio
+DEMO-021,2026-12-11,07:41,ParentSquare,Larkfern Office,Pajama day,Monday is pajama day! Participation is optional. Please keep slippers at home and wear regular shoes.,Both,None
+DEMO-022,2026-12-11,09:14,Email,Larkfern Grade One,Orchard visit,"Our field trip to Buttonberry Orchard is Wednesday, Dec 16 from 9 am to 1 pm. We'll be back for regular dismissal.",Both,None
+DEMO-023,2026-12-11,11:06,WhatsApp,"Lumi, room parent",Friday celebration,"Could AB bring 20 paper napkins for the classroom celebration on Friday, Dec 18? Plain ones are perfect.",AB,None
+DEMO-024,2026-12-11,12:39,WhatsApp,"Jori, room parent",Party supplies,"Please have PB bring 20 small paper plates on Friday, Dec 18 for our classroom celebration. Thanks for helping!",PB,None
+DEMO-025,2026-12-11,15:35,Extracurricular learning portals,Quillnest English,Friday readers,Just sharing the list of stories we enjoyed in English today. There is no assignment over the weekend.,Both,None
+DEMO-026,2026-12-12,08:28,SMS,Minnowmint Swim Club,Next Saturday,"The swimming lesson on Saturday, Dec 19 is from 9 am to 9:45 am in the shallow pool.",Both,None
+DEMO-027,2026-12-12,10:16,Extracurricular learning portals,Minnowmint Swim Club,Pool bag,"Pack goggles and a towel for each swimmer for Saturday, Dec 19. The changing rooms have reopened.",Both,None
+DEMO-028,2026-12-12,11:58,ParentSquare,Larkfern Science Circle,Science fair registration,"We've extended the science fair registration deadline from Tuesday, Dec 15 to Thursday, Dec 17 at 4 pm. The fee date stays the same.",Both,None
+DEMO-029,2026-12-12,14:21,WhatsApp,"Lumi, room parent",Library reminder,"Quick reminder to return both library books on Monday, Dec 14. The book cart leaves right after attendance!",Both,None
+DEMO-030,2026-12-12,17:25,Email,Acorn Abacus Club,December math tuition,"Reminder about December tuition. If you've already paid for both girls, you can ignore this email.",Both,None
+DEMO-031,2026-12-13,08:25,Extracurricular learning portals,Acorn Abacus Club,Math homework,Complete the math homework on page 6 by tomorrow. AB only needs to do the four number bonds at the top.,AB,PDF
+DEMO-032,2026-12-13,09:06,Extracurricular learning portals,Acorn Abacus Club,Math homework,Please complete the math homework on page 7 by tomorrow. PB can use coins to solve the two word problems.,PB,PDF
+DEMO-033,2026-12-13,10:48,SMS,Minnowmint Swim Club,Lane change,"Swimming has been rescheduled from Saturday, Dec 19 at 9 am to Saturday, Dec 19 from 10:30 am to 11:15 am. The pool is hosting a junior meet.",Both,None
+DEMO-034,2026-12-13,13:17,ParentSquare,Larkfern Grade One,Celebration helpers,"Please pack two labeled water bottles for Friday, Dec 18 and bring 12 sealed snack bags for our classroom celebration on Friday, Dec 18.",Both,None
+DEMO-035,2026-12-13,17:02,WhatsApp,Peachpine Art Room,Extra supplies,"If you're out shopping, please buy a soft eraser for each girl by Tuesday, Dec 15. Any brand is fine.",Both,None
